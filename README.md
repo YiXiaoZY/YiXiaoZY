@@ -11,7 +11,7 @@
 
 | Project | What it does |
 |---|---|
-| **[WonderMeet](https://github.com/YiXiaoZY/wondermeet)** | One web console for humanoid robots from different brands: telemetry, remote control, scheduled shows and live cameras |
+| **WonderMeet** 🔒 | One web console for humanoid robots from different brands: telemetry, remote control, scheduled shows and live cameras (private repository) |
 | **[g1_ws](https://github.com/YiXiaoZY/g1_ws)** | Connects the Unitree G1 to WonderMeet (ROS2, C++) |
 | **[booster_robot_ws](https://github.com/YiXiaoZY/booster_robot_ws)** | Connects the Booster K1 to WonderMeet, with head camera streaming (ROS2) |
 | **[Mini_pi_plus_ws](https://github.com/YiXiaoZY/Mini_pi_plus_ws)** | Connects the Hightorque Mini Hi / Mini Pi to WonderMeet, and squeaks as it walks (ROS1) |

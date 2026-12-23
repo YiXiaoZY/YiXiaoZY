@@ -11,7 +11,7 @@
 
 | 项目 | 做什么 |
 |---|---|
-| **[WonderMeet](https://github.com/YiXiaoZY/wondermeet)** | 用一个网页管理不同品牌的人形机器人：遥测、远程控制、定时表演、实时监控画面 |
+| **WonderMeet** 🔒 | 用一个网页管理不同品牌的人形机器人：遥测、远程控制、定时表演、实时监控画面（私有仓库） |
 | **[g1_ws](https://github.com/YiXiaoZY/g1_ws)** | 把宇树 G1 接入 WonderMeet（ROS2，C++） |
 | **[booster_robot_ws](https://github.com/YiXiaoZY/booster_robot_ws)** | 把加速进化 K1 接入 WonderMeet，带头部相机推流（ROS2） |
 | **[Mini_pi_plus_ws](https://github.com/YiXiaoZY/Mini_pi_plus_ws)** | 把高擎 Mini Hi / Mini Pi 接入 WonderMeet，走路还会「吱吱」响（ROS1） |
