@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" role="img" aria-label="A whale and a robot drawn with one continuous line">
+<style>
+.line{fill:none;stroke:#e6edf3;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;animation:draw 7s linear}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.eye{fill:#7d95ff;transform-box:fill-box;transform-origin:center;animation:show 7s linear,blink 5s 7s infinite}
+@keyframes show{0%,92%{opacity:0}100%{opacity:1}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.pen{display:none}}
+</style>
+<path class="line" pathLength="1" d="M0 150H210C235 150 246 128 248 104C234 102 220 92 216 76C232 74 246 78 254 90C260 76 274 70 290 72C288 88 276 100 262 104C264 124 276 130 292 118C316 96 350 84 384 86C424 88 446 112 448 150H556V120Q556 109 567 109H577V100H567Q556 100 556 89V72Q556 61 567 61H605Q616 61 616 72V89Q616 100 605 100H595V109H605Q616 109 616 120V150H800"/>
+<circle class="eye" cx="420" cy="122" r="3.500"/><circle class="eye" cx="575" cy="81" r="3.500"/><circle class="eye" cx="597" cy="81" r="3.500"/>
+<circle class="pen" r="5" fill="#7d95ff"><animateMotion dur="7s" fill="freeze" calcMode="linear" path="M0 150H210C235 150 246 128 248 104C234 102 220 92 216 76C232 74 246 78 254 90C260 76 274 70 290 72C288 88 276 100 262 104C264 124 276 130 292 118C316 96 350 84 384 86C424 88 446 112 448 150H556V120Q556 109 567 109H577V100H567Q556 100 556 89V72Q556 61 567 61H605Q616 61 616 72V89Q616 100 605 100H595V109H605Q616 109 616 120V150H800"/><animate attributeName="opacity" begin="7s" dur=".6s" to="0" fill="freeze"/></circle>
+</svg>
