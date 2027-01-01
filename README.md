@@ -40,6 +40,14 @@ Connects the Hightorque Mini Hi / Mini Pi, and squeaks as it walks<br>
 <sub><code>ROS1</code> <code>Python</code></sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<img src="assets/icons/python.svg" width="36" alt="Python" title="Python" /> <img src="assets/icons/pytorch.svg" width="36" alt="PyTorch" title="PyTorch" /> <img src="assets/icons/qwen.svg" width="36" alt="Qwen" title="Qwen" /><br>
+<a href="https://github.com/YiXiaoZY/xiaomei-store-robot"><b>xiaomei-store-robot</b></a><br>
+Turns a humanoid robot into a store manager that chats in Mandarin, Cantonese and English<br>
+<sub><code>Kotlin</code> <code>Qwen</code> <code>CosyVoice</code></sub>
+</td>
+</tr>
 </table>
 
 ### 👀 Vision & AI
